@@ -10,6 +10,7 @@ public class KhombisTests extends Base{
 
     public void verifyUserHomePageIsDisplayed(){
         homePage.verifyHomePageIsDisplayed();
+        takeScreenshots.takeSnapShots(driver, "HomePageScreenshot");
     }
 
     @Test(dependsOnMethods = "verifyUserHomePageIsDisplayed")
@@ -150,7 +151,7 @@ public class KhombisTests extends Base{
 
     @AfterClass
     public void tearDown(){
-        //driver.quit();
+        driver.quit();
     }
 
 

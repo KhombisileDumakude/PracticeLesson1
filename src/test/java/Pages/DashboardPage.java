@@ -201,6 +201,8 @@ public class DashboardPage {
 
 
     public boolean isPurchaseSuccessToastVisible() {
+        //explicit wait
+        //new WeDriverWait(driver, Duration.ofSeconds(20)).until(visibilityOF(element));
         WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(20));
         wait.until(ExpectedConditions.visibilityOf(purchaseSuccessToast));
         return purchaseSuccessToast.isDisplayed();
